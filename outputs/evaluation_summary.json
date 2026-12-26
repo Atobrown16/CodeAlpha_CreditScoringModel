@@ -1,0 +1,53 @@
+{
+    "dataset_records": 1000,
+    "training_records": 800,
+    "testing_records": 200,
+    "target_labels": {
+        "1": "Good credit",
+        "2": "Bad credit"
+    },
+    "positive_class": 2,
+    "cost_matrix": [
+        [
+            0,
+            1
+        ],
+        [
+            5,
+            0
+        ]
+    ],
+    "best_model_by_cost": "Random Forest",
+    "model_results": [
+        {
+            "model": "Logistic Regression",
+            "accuracy": 0.78,
+            "precision_bad": 0.6666666666666666,
+            "recall_bad": 0.5333333333333333,
+            "f1_bad": 0.5925925925925926,
+            "roc_auc": 0.8040476190476191,
+            "total_misclassification_cost": 156,
+            "average_cost_per_applicant": 0.78
+        },
+        {
+            "model": "Decision Tree",
+            "accuracy": 0.68,
+            "precision_bad": 0.46774193548387094,
+            "recall_bad": 0.48333333333333334,
+            "f1_bad": 0.47540983606557374,
+            "roc_auc": 0.6632738095238095,
+            "total_misclassification_cost": 188,
+            "average_cost_per_applicant": 0.94
+        },
+        {
+            "model": "Random Forest",
+            "accuracy": 0.715,
+            "precision_bad": 0.5189873417721519,
+            "recall_bad": 0.6833333333333333,
+            "f1_bad": 0.5899280575539568,
+            "roc_auc": 0.7832142857142858,
+            "total_misclassification_cost": 133,
+            "average_cost_per_applicant": 0.665
+        }
+    ]
+}
